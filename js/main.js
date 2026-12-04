@@ -137,4 +137,13 @@
             }
         });
     });
+
+    // 입금 계좌 [복사] (2026-12-04) — 은행 앱에 바로 붙여 넣게
+    document.querySelectorAll(".price-bank-copy").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+            var v = btn.getAttribute("data-copy"), done = function () { btn.textContent = T("복사했어요"); setTimeout(function () { btn.textContent = T("복사"); }, 1800); };
+            if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(v).then(done, function () { prompt(T("계좌번호를 길게 눌러 복사해 주세요"), v); });
+            else prompt(T("계좌번호를 길게 눌러 복사해 주세요"), v);
+        });
+    });
 })();

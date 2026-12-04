@@ -511,6 +511,15 @@ section > * { max-width: var(--w); margin-left: auto; margin-right: auto; }
 .price-faq p:not(.price-faq-q) { color: var(--muted); font-size: 15px; }
 .price-btn { margin-top: 18px; justify-self: stretch; }
 .price-how { font-size: 13px; color: var(--muted); text-align: center; }
+/* 입금 계좌 (2026-12-04) */
+.price-bank { margin-top: 12px; padding: 14px 16px; border-radius: 10px; border: 1px solid var(--line); background: rgba(18, 14, 20, .5); text-align: center; display: grid; gap: 4px; }
+.price-bank-t { font-size: 12px; letter-spacing: .08em; color: var(--muted); }
+.price-bank-n { font-size: 17px; color: var(--text); display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap; }
+.price-bank-n b { color: var(--gold-hi); font-weight: 700; letter-spacing: .02em; font-variant-numeric: tabular-nums; }
+.price-bank-copy { font: inherit; font-size: 12px; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--gold-lo); background: transparent; color: var(--gold-hi); cursor: pointer; }
+.price-bank-copy:hover { background: rgba(201, 154, 114, .14); }
+.price-bank-h { font-size: 13.5px; color: var(--text); }
+.price-bank-d { font-size: 12.5px; line-height: 1.6; color: var(--muted); margin-top: 2px; }
 .price-rule h3 { font-family: var(--f-display); font-size: clamp(20px, 2.2vw, 24px); font-weight: 700; margin-bottom: 18px; }
 .price-steps { list-style: none; padding: 0; margin: 0; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
 .price-steps li { display: grid; grid-template-columns: 8.5em 7.5em minmax(0, 1fr); gap: 4px 16px; align-items: baseline; padding: 18px 22px; background: var(--ink); }
