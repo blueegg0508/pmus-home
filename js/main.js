@@ -121,7 +121,7 @@
             ref = localStorage.getItem(REF) || "";
         } catch (e) { /* 저장소를 못 쓰는 창 */ }
         if (!ref) return;
-        document.querySelectorAll('a[href^="https://blueegg0508.github.io/pmus/"]').forEach(function (a) {
+        document.querySelectorAll('a[href^="https://app.pmus.io/"]').forEach(function (a) {
             var u = new URL(a.getAttribute("href"));
             u.searchParams.set("ref", ref);
             a.setAttribute("href", u.toString());
