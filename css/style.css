@@ -528,6 +528,17 @@ section > * { max-width: var(--w); margin-left: auto; margin-right: auto; }
 .price-step-v { font-weight: 700; color: var(--gold-hi); }
 .price-step-d { font-size: 14px; color: var(--muted); }
 .price-notes { margin: 20px 0 0; padding-left: 1.1em; display: grid; gap: 8px; font-size: 14px; color: var(--muted); }
+/* 이용 안내 (2026-12-11 새 정책) — 30일 무료 카드 + 30일 뒤 고르는 4가지 버전 */
+.price-now .won { font-family: var(--f-body); font-size: .4em; font-weight: 700; color: var(--gold-hi); }
+.price-how a, .price-faq a { color: var(--gold-hi); }
+.price-tiers { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.price-tier { display: grid; align-content: start; gap: 6px; padding: 18px 18px 16px; border-radius: var(--radius); border: 1px solid var(--line); background: var(--ink); }
+.price-tier .pt-kind { justify-self: start; font-size: 12px; font-weight: 700; padding: 1px 10px; border-radius: 999px; border: 1px solid var(--gold-lo); color: var(--gold-hi); }
+.price-tier.is-free .pt-kind { border-color: transparent; color: var(--ink); background: var(--gold-hi); }
+.price-tier .pt-name { font-family: var(--f-display); font-size: clamp(20px, 2.2vw, 24px); font-weight: 700; line-height: 1.3; color: var(--text); }
+.price-tier .pt-desc { font-size: 14px; line-height: 1.55; color: var(--muted); }
+.price-tier .pt-soon { font-size: 14px; color: var(--muted); }
+.price-tier .pt-soon::before { content: ""; display: inline-block; width: 14px; height: 1px; margin-right: 8px; vertical-align: middle; background: var(--gold-lo); }
 @media (max-width: 900px) {
     .price-wrap { grid-template-columns: minmax(0, 1fr); }
 }

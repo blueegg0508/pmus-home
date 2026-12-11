@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Nanum+Myeongjo:wght@700&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-<link rel="stylesheet" href="css/style.css?v=45">
+<link rel="stylesheet" href="css/style.css?v=46">
 </head>
 <body data-i18n-blocks>
 
@@ -32,7 +32,7 @@
     <a href="#ask">고객의 말</a>
     <a href="#why">도입 배경</a>
     <a href="#features">기능</a>
-    <a href="#price">가격</a>
+    <a href="#price">이용 안내</a>
     <a href="company.html">회사 소개</a>
   </nav>
   <span class="top-end"><span data-lang-pick></span><a class="btn btn-small" href="#apply">도입 신청</a></span>
@@ -51,7 +51,7 @@
         고객은 확신하고, 원장님은 설명이 줄어듭니다.
       </p>
       <div class="hero-cta">
-        <a class="btn" href="https://app.pmus.io/" target="_blank" rel="noopener">7일 무료로 써 보기</a>
+        <a class="btn" href="https://app.pmus.io/" target="_blank" rel="noopener">30일 무료로 써 보기</a>
         <a class="btn btn-ghost" href="#install">설치 방법</a>
       </div>
       <ul class="hero-facts">
@@ -381,61 +381,50 @@
     </ol>
   </section>
 
-  <!-- ⑧ 가격 — 최종 가격표 (2026-11-20 원장님 결정) · 기간별 일시 결제 · VAT 포함.
-       오늘 날짜로 지금 시기(오픈가 · 행사가 · 정상가)를 골라 js/main.js 가 채운다. 규칙은 js/pricing.js -->
+  <!-- ⑧ 이용 안내 — 2026-12-11 새 정책 (docs/정책-2026-12-11-무료30일.md).
+       설치한 날부터 각자 30일 모든 기능 무료 → 무료(광고 포함) · 라이트 · 스탠다드 · 프로 중 선택.
+       버전별 기능 · 가격은 아직 정해지지 않았다 — 숫자 · 기능 목록을 지어내지 않고 "곧 안내"로만 쓴다. -->
   <section class="price" id="price">
     <div class="section-head">
-      <p class="eyebrow" data-p="eyebrow">오픈가 · 2026년 12월까지</p>
-      <h2>필요한 기간만큼,<br>지금이 가장 낮은 가격입니다</h2>
-      <p class="section-lead" data-p="lead">3개월 · 6개월 · 12개월 중에 고르세요. 2027년 1월부터는 행사가, 2027년 7월부터는 정상가로 바뀝니다.</p>
+      <p class="eyebrow">이용 안내</p>
+      <h2>설치한 날부터 30일,<br>모든 기능 무료</h2>
+      <p class="section-lead">설치한 날부터 30일 동안 PMUS 의 모든 기능을 무료로 써 보세요. 30일 뒤에는 무료(광고 포함) · 라이트 · 스탠다드 · 프로 중에서 고르실 수 있어요.</p>
     </div>
 
     <div class="price-wrap">
       <div class="price-card">
-        <p class="price-plan">PMUS 기간 이용권</p>
-        <p class="price-badge" data-p="badge">오픈가 · 스탠다드</p>
-        <ul class="price-plans" data-p="plans">
-          <li><span class="pp-name">3개월</span><span class="pp-price">79,000<small>원</small></span><span class="pp-month">월 26,333원</span></li>
-          <li><span class="pp-name">6개월</span><span class="pp-price">120,000<small>원</small></span><span class="pp-month">월 20,000원</span></li>
-          <li class="pp-best"><span class="pp-name">12개월 <em>추천</em></span><span class="pp-price">179,000<small>원</small></span><span class="pp-month">월 14,917원</span></li>
-        </ul>
-        <p class="price-vat">VAT 포함 · 기간별 일시 결제</p>
+        <p class="price-plan">PMUS 무료 이용</p>
+        <p class="price-badge">설치한 날부터</p>
+        <p class="price-now">30<span class="won">일 무료</span></p>
+        <p class="price-vat">누구나, 언제 설치하든 그날부터 30일</p>
 
         <ul class="price-incl">
           <li>눈썹 · 입술 시뮬레이션 모든 기능</li>
-          <li>iOS · Android, 기기 1대 등록</li>
-          <li>이용 기간 동안 기능 업데이트 추가 비용 없음</li>
+          <li>iOS · Android</li>
+          <li>새 버전은 저절로 적용</li>
         </ul>
-        <p class="price-day" data-p="day">12개월권을 하루로 나누면 <strong>약 490원</strong> <span>(179,000원 ÷ 365일, VAT 포함)</span></p>
 
-        <a class="btn price-btn" href="https://pf.kakao.com/_xexdcFX" target="_blank" rel="noopener" data-p="cta">오픈가로 신청하기</a>
-        <p class="price-how">결제 연결 전까지는 카카오톡으로 신청을 받습니다.</p>
-        <!-- 입금 계좌 (2026-12-04 원장님: "한글로 표시해줘") — 은행 · 번호 · 예금주는 어느 언어에서나 한글 그대로 -->
-        <div class="price-bank">
-          <p class="price-bank-t">입금 계좌</p>
-          <p class="price-bank-n"><span data-no-i18n>농협</span> <b data-no-i18n>302-2188-9312-51</b> <button type="button" class="price-bank-copy" data-copy="농협 302-2188-9312-51">복사</button></p>
-          <p class="price-bank-h">예금주 <span data-no-i18n>박헌남(드림가온)</span></p>
-          <p class="price-bank-d">카카오톡으로 신청하신 뒤 입금해 주시면, 입금을 확인하고 등록 키를 보내 드립니다.</p>
-        </div>
-        <p class="price-policy">신청 전에 <a href="refund.html">결제 · 환불 규정</a>을 꼭 확인해 주세요. 키를 등록해 이용을 시작한 뒤에는 단순 변심 환불이 되지 않습니다.</p>
+        <a class="btn price-btn" href="https://app.pmus.io/" target="_blank" rel="noopener">30일 무료로 써 보기</a>
+        <p class="price-how">궁금한 점은 <a href="https://pf.kakao.com/_xexdcFX" target="_blank" rel="noopener">카카오톡 채널</a>로 물어봐 주세요.</p>
       </div>
 
       <div class="price-rule">
-        <h3>가격 일정</h3>
-        <ol class="price-steps price-steps-3" data-p="steps">
-          <li class="on"><span class="price-step-n">2026년 12월까지</span><span class="price-step-v">오픈가</span><span class="price-step-d">스탠다드 · 3개월 79,000원 · 6개월 120,000원 · 12개월 179,000원</span></li>
-          <li><span class="price-step-n">2027년 1월부터</span><span class="price-step-v">행사가</span><span class="price-step-d">프로 · 옵션1 · 3개월 99,000원 · 6개월 150,000원 · 12개월 239,000원</span></li>
-          <li><span class="price-step-n">2027년 7월부터</span><span class="price-step-v">정상가</span><span class="price-step-d">프로 · 옵션1,2 · 3개월 119,000원 · 6개월 180,000원 · 12개월 299,000원</span></li>
-        </ol>
+        <h3>30일 뒤에는 버전을 고르세요</h3>
+        <ul class="price-tiers">
+          <li class="price-tier is-free"><span class="pt-kind">광고 포함</span><strong class="pt-name">무료</strong><span class="pt-desc">라이트보다 적은 기본 기능</span></li>
+          <li class="price-tier"><span class="pt-kind">유료</span><strong class="pt-name">라이트</strong><span class="pt-soon">곧 안내</span></li>
+          <li class="price-tier"><span class="pt-kind">유료</span><strong class="pt-name">스탠다드</strong><span class="pt-soon">곧 안내</span></li>
+          <li class="price-tier"><span class="pt-kind">유료</span><strong class="pt-name">프로</strong><span class="pt-soon">곧 안내</span></li>
+        </ul>
         <ul class="price-notes">
-          <li>모든 가격은 VAT 포함이며, 결제하는 날의 가격이 적용됩니다.</li>
-          <li>이용 기간이 길수록 한 달 가격이 낮습니다. 12개월권은 3개월권보다 한 달에 11,000원 이상 아낍니다.</li>
-          <li>구매 전 <strong>7일 무료 체험</strong>으로 먼저 써 보세요. 라이선스 키 <strong>등록 전</strong>에는 7일 이내 전액 환불, <strong>등록 후</strong>에는 단순 변심 환불이 되지 않습니다. 기간 이용권은 언제든 중도 해지할 수 있습니다(이용 기간 · 위약금 공제). <a href="refund.html">환불 규정 보기</a></li>
+          <li>라이트 · 스탠다드 · 프로는 버전마다 쓸 수 있는 기능이 다릅니다. 버전별 기능과 가격은 곧 안내해 드립니다.</li>
+          <li>유료 버전 결제는 카드 결제로 준비하고 있어요.</li>
+          <li>30일은 설치한 날부터 원장님마다 따로 셉니다.</li>
         </ul>
 
         <div class="price-faq">
-          <p class="price-faq-q">“조금 더 기다렸다가 살까요?”</p>
-          <p data-p="faq">물론 괜찮습니다. 먼저 7일 무료 체험으로 충분히 써 보세요. 다만 오픈가는 2026년 12월까지이고, 1월부터는 12개월권이 239,000원으로 바뀝니다. 지금 시작하시면 가장 낮은 가격으로, 앞으로 추가될 기능도 이용 기간 동안 함께 받아 보실 수 있습니다.</p>
+          <p class="price-faq-q">“30일이 지나면 어떻게 되나요?”</p>
+          <p>무료(광고 포함) · 라이트 · 스탠다드 · 프로 중에서 고르시면 됩니다. 무료 버전은 라이트보다 기능이 적고 광고가 붙어요. 궁금한 점은 <a href="https://pf.kakao.com/_xexdcFX" target="_blank" rel="noopener">카카오톡 채널</a>로 물어봐 주세요.</p>
         </div>
       </div>
     </div>
@@ -445,10 +434,10 @@
   <section class="apply" id="apply">
     <img class="apply-logo" src="assets/img/logo-full.png" alt="PMUS Permanent Makeup Simulator" width="560" height="401">
     <h2>다음 상담부터,<br>눈으로 확인하는 상담으로</h2>
-    <p>라이선스 등록 한 번이면 바로 사용할 수 있습니다.</p>
+    <p>설치한 날부터 30일, 모든 기능을 무료로 써 보세요.</p>
     <div class="apply-cta">
-      <!-- TODO: 결제 페이지 연결 -->
-      <a class="btn" href="https://pf.kakao.com/_xexdcFX" target="_blank" rel="noopener">지금 도입하기</a>
+      <!-- 유료 버전 결제(카드 · PG)가 연결되면 결제 버튼을 더한다 -->
+      <a class="btn" href="https://app.pmus.io/" target="_blank" rel="noopener">30일 무료로 써 보기</a>
       <!-- TODO: 카카오톡 채널 / 문의 연결 -->
       <a class="btn btn-ghost" href="https://pf.kakao.com/_xexdcFX" target="_blank" rel="noopener">상담 먼저 받기</a>
       <a class="btn btn-ghost" href="company.html#contact">프로그램 문의 남기기</a>
@@ -458,7 +447,7 @@
     <div class="install" id="install">
       <h3>PMUS 설치하기</h3>
       <p class="install-lead">앱 스토어 없이 <b>버튼 하나로 설치</b>합니다. 폰 · 태블릿에서 [PMUS 열기]를 누르면 <b>앱 설치 화면</b>이 나오고,
-        설치한 앱은 주소창 없이 <b>전체 화면</b>으로 열립니다. <b>새 버전은 저절로 적용</b>되고, 처음 열면 <b>7일 무료 체험</b>이 시작됩니다 (한 분당 한 번).</p>
+        설치한 앱은 주소창 없이 <b>전체 화면</b>으로 열립니다. <b>새 버전은 저절로 적용</b>되고, 설치한 날부터 <b>30일 동안 모든 기능이 무료</b>입니다 (한 분당 한 번).</p>
       <a class="btn install-open" href="https://app.pmus.io/" target="_blank" rel="noopener">PMUS 열기</a>
       <div class="install-grid">
         <div class="install-card">
@@ -480,7 +469,7 @@
           <p class="install-note">애플은 웹에서 설치 창을 띄울 수 없게 막아 두어 세 번 누르셔야 합니다. 설치 화면이 그림으로 안내해 드려요.</p>
         </div>
       </div>
-      <p class="install-note">구매하신 뒤에는 앱의 <b>기기 코드</b>를 카카오톡으로 보내 주시면 등록 키를 드립니다. 고객 사진은 기기 밖으로 나가지 않습니다.</p>
+      <p class="install-note">30일 뒤에는 <b>무료(광고 포함) · 라이트 · 스탠다드 · 프로</b> 중에서 고르실 수 있어요. 고객 사진은 기기 밖으로 나가지 않습니다.</p>
     </div>
   </section>
 
@@ -505,9 +494,8 @@
   </dl>
 </footer>
 
-<script src="js/pricing.js?v=42"></script>
 <script src="js/biz.js?v=44"></script>
-<script src="js/main.js?v=43"></script>
+<script src="js/main.js?v=44"></script>
 <script src="js/reels.js?v=2"></script>
 </body>
 </html>
