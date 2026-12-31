@@ -37,7 +37,7 @@
     }
 
     // 스크롤 등장
-    var targets = document.querySelectorAll(".section-head, .ask-col, .ask-punch, .pain, .shift, .voice-card, .feat, .more-grid, .consult-scene, .flow-list, .price-wrap, .apply > *");
+    var targets = document.querySelectorAll(".section-head, .ask-col, .ask-punch, .pain, .shift, .voice-card, .feat, .more-grid, .consult-scene, .flow-list, .price-wrap, .price-table-wrap, .apply > *");
     if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
         var io = new IntersectionObserver(function (entries) {
             entries.forEach(function (e) {
@@ -48,7 +48,7 @@
     }
 
     // 가격 (2026-12-11) — 날짜로 오픈가 · 행사가 · 정상가를 골라 채우던 코드(js/pricing.js)는 새 정책(설치한 날부터 30일 무료 →
-    // 무료 · 라이트 · 스탠다드 · 프로)으로 없앴다. #price 는 index.html 에 글로만 있다. 아래 T · L 은 [data-todo] 알림이 쓴다.
+    // 무료 · 라이트 · 스탠다드 · 프로)으로 없앴다. #price 는 index.html 에 글로만 있다 (2026-12-31 확정 요금표 포함). 아래 T · L 은 [data-todo] 알림이 쓴다.
     // 언어팩 (2026-11-21) — 한국어는 예전 문장 그대로, 다른 언어는 {이름} 자리가 있는 문장 틀을 사전에서 찾아 채운다.
     var I = window.PMUS_I18N;
     var tr = function () { return !!(I && I.lang !== "ko" && I.dict && I.dict()); };
