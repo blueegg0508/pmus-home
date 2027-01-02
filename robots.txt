@@ -1,4 +1,10 @@
 User-agent: *
 Allow: /
+Disallow: /admin
+Disallow: /app/
+Disallow: /lab/
+Disallow: /team/
+Disallow: /nda/
+Disallow: /api/
 
 Sitemap: https://www.pmus.io/sitemap.xml
